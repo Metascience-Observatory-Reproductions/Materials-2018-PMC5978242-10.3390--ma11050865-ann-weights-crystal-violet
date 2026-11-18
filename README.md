@@ -11,6 +11,10 @@
 Ruan W., Hu J., Qi J., Hou Y., Cao R., Wei X. "Removal of Crystal Violet by Using Reduced-Graphene-Oxide-Supported Bimetallic Fe/Ni Nanoparticles (rGO/Fe/Ni): Application of Artificial Intelligence Modeling for the Optimization Process." *Materials* 2018; 11(5): 865.
 [doi:10.3390/ma11050865](https://doi.org/10.3390/ma11050865) · [Europe PMC](https://europepmc.org/article/PMC/PMC5978242).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 **Table 6** has 10 rows (neurons) and the columns `wi` (four input variables), `bi`, `wj` and `bj`; `table6.csv` is the full transcription. The caption reads: "The weights and biases of BP-ANN in input–hidden layers (wi and bi) and hidden–output layer (wj and bj)."
@@ -159,7 +163,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This research was funded by the National Natural Science Foundation of China under Grants No. 21667012 and 21367009, and the National 111 Project of China under Grant No. D17016."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
